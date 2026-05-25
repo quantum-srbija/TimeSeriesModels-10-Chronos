@@ -42,9 +42,9 @@ SEED = 39
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
-CSV_PATH = "/Users/4c/Desktop/GHQ/KvantniRegresor/loto7hh_4620_k41.csv"
-OUT_TXT = Path("/Users/4c/Desktop/GHQ/TimeSeriesModels/10_Chronos_loto_v2_predikcija.txt")
-PLOT_PATH = "/Users/4c/Desktop/GHQ/TimeSeriesModels/10_chronos_loto_scores.png"
+CSV_PATH = "/loto7hh_4620_k41.csv"
+OUT_TXT = Path("/10_Chronos_loto_v2_predikcija.txt")
+PLOT_PATH = "/10_chronos_loto_scores.png"
 
 N_MIN, N_MAX = 1, 39
 K = 7
@@ -230,7 +230,7 @@ Chronos back-test (poslednjih 100 izvlačenja) ...
 Chronos predikcija sledećeg kola ...
 
 Predikcija sledeće Loto 7/39 kombinacije:
-Chronos -> [7, 8, 24, 25, 33, 34, 37]  (suma=168, neparnih=4/7, niskih(<=19)=2/7, raspon=30)
+Chronos -> [7, x, 24, y, 33, z, 37]  (suma=168, neparnih=4/7, niskih(<=19)=2/7, raspon=30)
 
 Back-test (poslednjih 100 izvlačenja):
 model          hits/7    hit%     AUC    LRAP
