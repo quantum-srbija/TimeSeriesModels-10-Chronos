@@ -1,0 +1,6 @@
+
+--- 2026-05-25 21:08:56.929247 (seed=39, N=4620, model=amazon/chronos-t5-tiny) ---
+Chronos -> [7, 8, 24, 25, 33, 34, 37]  (suma=168, neparnih=4/7, niskih(<=19)=2/7, raspon=30)
+back-test: hits/7=1.130, AUC=0.464, LRAP=0.238; baseline=1.256
+plot=/10_chronos_loto_scores.png
+elapsed=184.7s
